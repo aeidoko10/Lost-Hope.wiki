@@ -1,4 +1,4 @@
-# Theme
+# Level Theme
 ***
 
 The theme I originally had for *Lost Hope* was for it to be related to an abandoned lab facility as it would have more of a narrative to it's setting and creatures that exist within the settings which wasn't too bad but it reminded me of a horror series that I had watched where the monsters came from another world to take over the living world.
