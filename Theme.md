@@ -11,4 +11,5 @@ In this map it is a mix between a **church** and a **laboratory testing facility
 I have also listed them within the credits of this repository, as well.
 
 Credit (*Repository*) Link:
+
 [https://github.com/aeidoko10/Lost-Hope/wiki/Credits](Credits Pages)
