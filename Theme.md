@@ -16,4 +16,4 @@ Credit (*Repository*) Link:
 # Level Story
 ## This is just a short summary of the levels *theme* story! 
 ***
-The Last Hope Church used to be home for many people, and help uplift the spirits of many old and young alike. Now it's been left in ruin for many years without any real *hope* or salvation left for those that remain within its walls. What could have lead such a bright and benevolent place to just suddenly be left for dead? With such a good reputation and image shouldn't it be the place of wonders? The answers to these very questions can be better quoted as such: "As above, so below". Keep going down.
+The Last Hope Church used to be home for many people, and help uplift the spirits of many old and young alike. Now it's been left in ruin for many years without any real *hope* or salvation left for those that remain within its walls. What could have lead such a bright and benevolent place to just suddenly be left for dead? With such a good reputation and image shouldn't it be the place of wonders? The answers to these very questions can be better quoted as such: **"As above, so below"**. Keep going down.
