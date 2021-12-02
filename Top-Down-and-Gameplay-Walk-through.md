@@ -4,3 +4,4 @@ The church also serves as a school for young pre-school to middle school childre
 
 ![Top Down Image](https://github.com/aeidoko10/Lost-Hope/blob/main/Images/Player%20Map%20(Church%20Area).drawio.png)
 
+![Top Down Image 2](https://github.com/aeidoko10/Lost-Hope/blob/main/Images/Top%20Down%20and%20Walkthrough%202.drawio.png)
